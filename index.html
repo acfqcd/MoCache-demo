@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoCache 20-step video comparison</title>
+<style>
+  body { margin: 0; padding: 28px 32px 48px; background: #0d0f13; color: #e7e9ee;
+         font-family: -apple-system, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif; }
+  h1 { font-size: 23px; margin: 0 0 6px; }
+  .lead { color: #8d95a4; font-size: 13px; margin: 0 0 24px; }
+  h2 { font-size: 17px; margin: 28px 0 12px; }
+  table { border-collapse: collapse; margin: 0 0 16px; font-size: 13px; }
+  th, td { border: 1px solid #2b3140; padding: 6px 14px; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  th { background: #1a1f28; color: #aeb6c4; font-weight: 600; }
+  ul { list-style: none; padding: 0; margin: 0; max-width: 1200px; }
+  li { background: #161a21; border: 1px solid #262b35; border-radius: 10px;
+        padding: 13px 16px; margin-bottom: 9px; }
+  a { color: #8fb7ff; text-decoration: none; font-size: 15.5px; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+  .sub { display: block; color: #8d95a4; font-size: 12.5px; margin-top: 6px; line-height: 1.45; }
+</style>
+</head>
+<body>
+  <h1>MoCache 20-step video comparison</h1>
+  <p class="lead">Dense 49-step reference on the left, six methods on the right. Click a prompt title to open its player; each player supports sound and synchronized playback.</p>
+<section><h2>Long-form prompts</h2><table><thead><tr><th>Method</th><th>PSNR (dB)</th><th>ViSQOL</th><th>Time (s)</th></tr></thead><tbody>
+<tr><td>MoCache</td><td>30.63</td><td>4.278</td><td>92</td></tr>
+<tr><td>OSS</td><td>29.74</td><td>3.899</td><td>88</td></tr>
+<tr><td>DPCache</td><td>23.31</td><td>4.105</td><td>88</td></tr>
+<tr><td>BudCache</td><td>20.99</td><td>3.794</td><td>88</td></tr>
+<tr><td>SeaCache</td><td>26.76</td><td>3.988</td><td>92</td></tr>
+<tr><td>TaylorSeer</td><td>23.25</td><td>4.004</td><td>90</td></tr>
+</tbody></table><ul><li><a href="cinematic_realism_viewer.html">cinematic_realism</a><span class="sub">A young woman in a beige trench coat walks slowly through a rain-soaked Tokyo alley at night, neon signs reflecting on wet pavement, she glances toward the camera, slow dolly-in, shallow depth of field, cinematic volumetric lighting, realistic skin texture, subtle film grain, 24fps film look, 16:9, 15 seconds, no text, no watermark.</span></li>
+<li><a href="product_commercial_viewer.html">product_commercial</a><span class="sub">Premium product commercial of an amber glass perfume bottle standing on a black reflective pedestal, tiny water droplets on the glass, camera slowly orbits around the bottle, macro details, studio softbox lighting, warm rim light, glossy reflections, crisp focus, luxury advertising style, 4K, 16:9, 15 seconds, no text, no logo, no watermark.</span></li>
+<li><a href="epic_aerial_landscape_viewer.html">epic_aerial_landscape</a><span class="sub">Epic aerial drone shot flying over a misty pine forest valley at sunrise, camera glides forward and gradually tilts down, golden light rays cutting through fog, realistic clouds, high dynamic range, cinematic color grading, smooth stabilized motion, 4K, 16:9, 15 seconds, no text, no watermark.</span></li>
+<li><a href="golden_retriever_sunflowers_viewer.html">golden_retriever_sunflowers</a><span class="sub">A golden retriever running through a field of sunflowers on a sunny day, cinematic lighting, slow motion.</span></li></ul></section>
+</body>
+</html>

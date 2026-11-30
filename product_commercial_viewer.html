@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>product_commercial · MoCache 20-step comparison</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 18px 22px 40px; background: #0d0f13; color: #e7e9ee;
+    font-family: -apple-system, "Segoe UI", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  }
+  header { margin-bottom: 14px; }
+  h1 { font-size: 19px; margin: 0 0 6px; font-weight: 600; }
+  .prompt { margin: 0 0 12px; color: #a9b0bd; font-size: 13px; line-height: 1.5; max-width: 1200px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  button {
+    background: #232833; color: #e7e9ee; border: 1px solid #3a4150; border-radius: 8px;
+    padding: 7px 14px; font-size: 13px; cursor: pointer;
+  }
+  button:hover { background: #2d3442; }
+  select {
+    background: #232833; color: #e7e9ee; border: 1px solid #3a4150; border-radius: 8px;
+    padding: 7px 10px; font-size: 13px;
+  }
+  .hint { color: #7f8796; font-size: 12px; }
+  main { display: flex; gap: 12px; align-items: stretch; margin-top: 14px; }
+  .left { flex: 2 1 0; min-width: 0; display: flex; }
+  .right { flex: 3 1 0; min-width: 0; display: grid; grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(2, 1fr); gap: 10px; }
+  .cell { position: relative; margin: 0; background: #000; border-radius: 10px; overflow: hidden;
+           border: 1px solid #262b35; }
+  .left .cell { width: 100%; min-height: 240px; }
+  .right .cell { aspect-ratio: 16 / 9; }
+  video { display: block; width: 100%; height: 100%; object-fit: contain; background: #000; }
+  .left video { position: absolute; inset: 0; }
+  .tag {
+    position: absolute; top: 8px; left: 8px; z-index: 2; display: flex; gap: 8px; align-items: baseline;
+    background: rgba(0,0,0,.62); border-radius: 7px; padding: 4px 9px; pointer-events: none;
+    font-size: 13px; font-weight: 600; letter-spacing: .2px;
+  }
+  .tag .metric { font-weight: 400; font-size: 11.5px; color: #b8c0ce; }
+  .tag.best { background: rgba(24, 96, 52, .82); }
+  @media (max-width: 980px) {
+    main { flex-direction: column; }
+    .right { grid-template-columns: repeat(2, 1fr); grid-template-rows: auto; }
+    .left .cell { aspect-ratio: 16 / 9; min-height: 0; }
+    .left video { position: static; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>product_commercial · 20-step comparison</h1>
+  <p class="prompt">Premium product commercial of an amber glass perfume bottle standing on a black reflective pedestal, tiny water droplets on the glass, camera slowly orbits around the bottle, macro details, studio softbox lighting, warm rim light, glossy reflections, crisp focus, luxury advertising style, 4K, 16:9, 15 seconds, no text, no logo, no watermark.</p>
+  <div class="bar">
+    <button id="play">Play all</button>
+    <button id="replay">Replay</button>
+    <button id="pause">Pause all</button>
+    <label class="hint">Audio during sync: <select id="audio-src"><option value="dense">Dense 49</option><option value="mocache20">MoCache</option><option value="oss20">OSS</option><option value="dpcache20">DPCache</option><option value="budcache20">BudCache</option><option value="seacache20">SeaCache</option><option value="taylorseer20">TaylorSeer</option></select></label>
+    <span class="hint">Individual players keep their own volume controls</span>
+  </div>
+</header>
+<main>
+  <div class="left">
+    <figure class="cell">
+      <video id="dense" src="product_commercial_dense.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">Dense 49 <span class="metric">212 s</span></figcaption>
+    </figure>
+  </div>
+  <div class="right">
+    <figure class="cell">
+      <video id="mocache20" src="product_commercial_mocache20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">MoCache <span class="metric">32.91 dB · ViSQOL 4.394 · 92 s</span></figcaption>
+    </figure>
+    <figure class="cell">
+      <video id="oss20" src="product_commercial_oss20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">OSS <span class="metric">32.04 dB · ViSQOL 3.927 · 88 s</span></figcaption>
+    </figure>
+    <figure class="cell">
+      <video id="dpcache20" src="product_commercial_dpcache20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">DPCache <span class="metric">20.61 dB · ViSQOL 3.945 · 88 s</span></figcaption>
+    </figure>
+    <figure class="cell">
+      <video id="budcache20" src="product_commercial_budcache20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">BudCache <span class="metric">21.64 dB · ViSQOL 3.564 · 88 s</span></figcaption>
+    </figure>
+    <figure class="cell">
+      <video id="seacache20" src="product_commercial_seacache20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">SeaCache <span class="metric">28.76 dB · ViSQOL 4.088 · 92 s</span></figcaption>
+    </figure>
+    <figure class="cell">
+      <video id="taylorseer20" src="product_commercial_taylorseer20.mp4" controls playsinline preload="metadata"></video>
+      <figcaption class="tag">TaylorSeer <span class="metric">24.63 dB · ViSQOL 4.190 · 90 s</span></figcaption>
+    </figure>
+  </div>
+</main>
+<script>
+  const vids = [...document.querySelectorAll('video')];
+  const audioSel = document.getElementById('audio-src');
+  function startAll() {
+    const audioId = audioSel.value;
+    vids.forEach(v => {
+      v.muted = (v.id !== audioId);
+      v.currentTime = 0;
+      v.play().catch(() => {});
+    });
+  }
+  document.getElementById('play').addEventListener('click', startAll);
+  document.getElementById('replay').addEventListener('click', startAll);
+  document.getElementById('pause').addEventListener('click', () => vids.forEach(v => v.pause()));
+</script>
+</body>
+</html>
